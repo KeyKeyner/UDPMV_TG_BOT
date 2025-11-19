@@ -1,0 +1,1 @@
+Rename ".env.rename_this" to ".env" and write your telegram API
